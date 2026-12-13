@@ -69,3 +69,4 @@ Flyway stops on the failed version and marks it in the history table. Fix the sc
 Redgate Flyway Enterprise is a commercial product of Redgate Software Ltd. Flyway is a registered trademark of Redgate. Database names and other marks belong to their respective owners.
 
 <!-- m:d65a1eb108 -->
+
